@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(imagenes/amigos1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+    
+}
+
+h1 {
+    color: #2b78e5;
+    text-align: center;
+    margin: 40px;
+}
+
+.container {
+    color: #7fa9e4;
+    width: 400px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 20px;
+    padding: 50px;
+    border-radius: 30%;
+    background-color: rgba(255, 255, 255, 0.1);
+
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #a9c7ec;
+    background-color: #d6dfed;
+    border-radius: 20px;
+    
+}
+
+button {
+    padding: 8px 15px;
+    background-color: #4276ee;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #051c80;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: white;
+    margin: 5px auto;
+    padding: 8px;
+    width: 200px;
+    border-radius: 5px;
+}
+
+#resultado {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #080a72;
+    margin-top: 15px;
+}
+
