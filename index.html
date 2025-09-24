@@ -3,23 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amigo Secreto</title>
+    <title>Sistema de Inventario</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#0f172a">
 </head>
 <body>
-    <h1>Amigo Secreto</h1>
+    <header class="app-header">
+        <div class="brand">
+            <span class="logo">🧮</span>
+            <span class="brand-text">Inventario</span>
+        </div>
+        <nav class="top-nav">
+            <a href="#/dashboard" class="nav-link">Dashboard</a>
+            <a href="#/productos" class="nav-link">Productos</a>
+            <a href="#/stock" class="nav-link">Stock</a>
+            <a href="#/usuarios" class="nav-link role-admin-only">Usuarios</a>
+            <a href="#/reportes" class="nav-link">Reportes</a>
+            <div class="divider"></div>
+            <a href="#/facturacion" class="nav-link">Facturación</a>
+            <a href="#/compras" class="nav-link">Compras</a>
+            <a href="#/notificaciones" class="nav-link">Notificaciones</a>
+        </nav>
+        <div class="actions">
+            <div class="role-switcher">
+                <button id="roleBtn" class="btn btn-secondary">Rol: Admin ▾</button>
+                <div id="roleMenu" class="dropdown-menu hidden">
+                    <button class="dropdown-item" data-role="admin">Admin</button>
+                    <button class="dropdown-item" data-role="empleado">Empleado</button>
+                    <button class="dropdown-item" data-role="lectura">Solo lectura</button>
+                </div>
+            </div>
+        </div>
+    </header>
 
-    <div class="container">
-        <input type="text" id="nombre" placeholder="Escribe un nombre">
-        <button onclick="adicionar()">Añadir</button>
-    </div>
+    <main id="app" class="app-content" aria-live="polite"></main>
 
-    <ul id="lista"></ul>
-
-    <button id="sortear" onclick="sortearAmigo()">Sortear Amigo</button>
-
-    <p id="resultado"></p>
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
     <script src="script.js"></script>
+    <noscript>Para usar esta aplicación, habilita JavaScript.</noscript>
+    <footer class="app-footer">
+        <span>© <span id="year"></span> Inventario • Demo</span>
+    </footer>
 </body>
 </html>
